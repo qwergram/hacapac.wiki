@@ -5,9 +5,9 @@ The file format will be saved as ASCII text files, allowing for any 3rd party to
 
 - `#`: Wall
 - `@`: Pacman
-- `P`: Pinky
 - `B`: Blinky
 - `I`: Inky
+- `P`: Pinky
 - `C`: Clyde
 - `=`: Gate
 - `o`: Food Pellet
